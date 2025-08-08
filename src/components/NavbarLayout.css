@@ -1,0 +1,22 @@
+.main-content {
+  padding: 2rem;
+  flex: 1;
+  background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+  overflow-y: auto;
+}
+
+.welcome-box,
+.weekly-placeholder,
+.weather-fact,
+.weather-mood {
+  background: white;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1rem;
+  border-radius: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2, h3, h4 {
+  color: #003366;
+  margin-bottom: 0.5rem;
+}

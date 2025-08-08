@@ -1,0 +1,65 @@
+.sidebar {
+  width: 250px;
+  background-color: skyblue;
+  padding: 20px;
+  border-right: 1px solid #ccc;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.sidebar-top {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.sidebar-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  background-color: #e0e7ff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.sidebar-btn:hover {
+  background-color: #c7d2fe;
+}
+
+.sidebar-history h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.history-list {
+  list-style: none;
+  padding: 0;
+}
+
+.history-list li {
+  padding: 6px 0;
+  border-bottom: 1px solid black;
+  font-size: 17px;
+}
+
+.daily-tip {
+  margin-bottom: 20px;
+}
+
+.tip-list {
+  max-height: 180px;
+  overflow-y: auto;
+  padding-left: 16px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.tip-list li {
+  margin-bottom: 10px;
+}

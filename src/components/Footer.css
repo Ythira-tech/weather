@@ -1,0 +1,32 @@
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #eef1f7;
+  color: #444;
+  font-size: 0.9rem;
+  border-top: 1px solid #ccc;
+  
+}
+
+.footer a {
+  color: skyblue;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+/* In App.css or Footer.css */
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+
+}
+
+.content {
+  flex: 1; /* Pushes footer down */
+}
+
+
